@@ -1,16 +1,5 @@
 # Khai Efraim | Mac (Vercel build)
 
-Situs statis (`public/`), tanpa build. Pesan dari app Mail dan Messages dikirim ke email lewat **Web3Forms** (paket gratis: 250 pesan per bulan, harus dikirim dari browser).
-
-## Setup
-
-1. Buka https://web3forms.com, buat Access Key dengan email penerima.
-2. Key sudah terpasang di `public/index.html` (`window.WEB3FORMS_KEY`). Ganti di situ kalau key berubah.
-3. Deploy: push ke GitHub lalu import di vercel.com, atau jalankan `npx vercel --prod` di folder ini.
-4. Kirim pesan tes, cek inbox dan folder spam.
-
-Field yang dikirim: `subject`, `from_name`, `name`, `topic`, `channel`, `message` (`botcheck` hanya kalau honeypot terisi).
-
 ## Notes
 
 - A harmless "Minified React error #418" shows in the browser console. It comes from rendering in the browser instead of hydrating server HTML, and the page recovers on its own.
